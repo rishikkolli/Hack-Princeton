@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aurora — talk through your symptoms</title>
+  <meta name="description" content="Aurora is a voice-first symptom checker: say how you feel and get links to reliable health articles. Built at HackPrinceton 2022.">
+  <link rel="stylesheet" href="web/style.css">
+  <script src="web/aurora.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#">aurora<span>.</span></a>
+    <nav>
+      <a href="#try">Try it</a>
+      <a href="#how">How it works</a>
+      <a href="#about">About</a>
+      <a href="https://github.com/rishikkolli/Hack-Princeton">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">HackPrinceton 2022 · rebuilt 2026</p>
+        <h1>Say how you feel.<br><em>Get pointed somewhere reliable.</em></h1>
+        <p class="lede">Aurora listens to your symptoms in plain language, by voice or text, and links you to trustworthy
+        health articles. It's built for people who can't easily reach a clinic and need a sensible first step.</p>
+        <div class="examples">
+          <span>Try:</span>
+          <button type="button" data-example="I have a fever and a sore throat">fever + sore throat</button>
+          <button type="button" data-example="I've been throwing up and I feel dizzy">throwing up, dizzy</button>
+          <button type="button" data-example="no fever but a bad cough and I'm exhausted">cough, exhausted</button>
+        </div>
+      </div>
+
+      <div class="chat" id="try" aria-label="Talk to Aurora">
+        <div class="chat-head">
+          <span class="dot"></span> Aurora
+          <label class="speak"><input type="checkbox" id="speak-toggle"> read replies aloud</label>
+        </div>
+        <div class="chat-log" id="chat-log" aria-live="polite"></div>
+        <form class="chat-form" id="chat-form" autocomplete="off">
+          <button type="button" class="mic" id="mic-btn" aria-label="Speak your answer" title="Speak your answer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V22h2v-3.08A7 7 0 0 0 19 12h-2Z"/></svg>
+          </button>
+          <input id="chat-input" type="text" aria-label="Your answer" placeholder="Type here, or tap the mic and talk">
+          <button type="submit" class="send">Send</button>
+        </form>
+        <button type="button" class="restart" id="restart-btn" hidden>Start over</button>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <h2>How it works</h2>
+      <ol>
+        <li><strong>Listen.</strong> Speech is transcribed in your browser (Web Speech API) or by SpeechRecognition in the Python app.</li>
+        <li><strong>Understand.</strong> A phrase matcher finds symptoms in what you said, handles plurals, and ignores negations like “I don't have a fever.”</li>
+        <li><strong>Check for danger first.</strong> Warning signs such as chest pain, trouble breathing or fainting trigger an urgent “get help now” message before anything else.</li>
+        <li><strong>Point to sources.</strong> Matched symptoms are ranked and linked to articles from sources like Mayo Clinic, Healthline and MedlinePlus.</li>
+      </ol>
+      <p class="fine">The website and the Python CLI share one symptom database, <code>aurora/data/symptoms.json</code>, and the same matching rules.</p>
+    </section>
+
+    <section class="about" id="about">
+      <h2>About</h2>
+      <p>Aurora started as a 24-hour HackPrinceton project by Kartik Aggarwal, Samarth Dev, Rishik Kolli and Krystian Bista. The idea: if
+      you can describe how you feel, you should be able to get to reliable medical information in seconds, even without a doctor nearby.
+      The original prototype was a Python script; this version runs entirely in your browser, and nothing you type or say is stored.</p>
+      <p class="disclaimer">Aurora gives general health information, not a diagnosis or medical advice. In an emergency, call your local emergency number.</p>
+    </section>
+  </main>
+
+  <footer>Made at HackPrinceton · <a href="https://github.com/rishikkolli/Hack-Princeton">Source on GitHub</a></footer>
+</body>
+</html>
