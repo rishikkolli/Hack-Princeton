@@ -1,5 +1,7 @@
 # Aurora — voice-first symptom checker
 
+**Live demo: [rishikkolli.github.io/Hack-Princeton](https://rishikkolli.github.io/Hack-Princeton/)**
+
 Say how you feel, and Aurora points you to a reliable health article. It started as a 24-hour **HackPrinceton 2022** project and was rebuilt in 2026 as a tested Python package plus a website that runs entirely in the browser.
 
 **Team:** Kartik Aggarwal, Samarth Dev, Rishik Kolli, Krystian Bista
@@ -15,7 +17,7 @@ Say how you feel, and Aurora points you to a reliable health article. It started
 
 ## Try the website
 
-Open `index.html` through any static server (the page loads the symptom database with `fetch`, so it won't work from `file://`):
+Use the [live demo](https://rishikkolli.github.io/Hack-Princeton/), or run it locally. Open `index.html` through any static server (the page loads the symptom database with `fetch`, so it won't work from `file://`):
 
 ```bash
 python -m http.server 8000
