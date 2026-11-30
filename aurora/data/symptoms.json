@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "status": {
+    "healthy": [
+      "healthy",
+      "good",
+      "great",
+      "fine",
+      "well",
+      "okay",
+      "ok",
+      "alright"
+    ],
+    "sick": [
+      "sick",
+      "ill",
+      "unwell",
+      "bad",
+      "terrible",
+      "awful",
+      "under the weather",
+      "hurt",
+      "hurts",
+      "pain"
+    ]
+  },
+  "negators": [
+    "no",
+    "not",
+    "don't",
+    "dont",
+    "doesn't",
+    "never",
+    "without",
+    "haven't",
+    "isn't",
+    "aren't"
+  ],
+  "red_flags": [
+    {
+      "id": "chest_pain",
+      "keywords": [
+        "chest pain",
+        "chest hurts",
+        "chest pressure",
+        "chest tightness",
+        "tight chest"
+      ],
+      "message": "Chest pain or pressure can be a sign of a heart attack. Call your local emergency number now."
+    },
+    {
+      "id": "breathing",
+      "keywords": [
+        "can't breathe",
+        "cant breathe",
+        "cannot breathe",
+        "trouble breathing",
+        "difficulty breathing",
+        "struggling to breathe",
+        "gasping"
+      ],
+      "message": "Severe trouble breathing needs emergency care. Call your local emergency number now."
+    },
+    {
+      "id": "stroke",
+      "keywords": [
+        "face drooping",
+        "slurred speech",
+        "one side numb",
+        "sudden numbness",
+        "sudden weakness",
+        "can't speak"
+      ],
+      "message": "Sudden numbness, weakness or trouble speaking can be a stroke. Call your local emergency number now."
+    },
+    {
+      "id": "consciousness",
+      "keywords": [
+        "fainted",
+        "passed out",
+        "unconscious",
+        "seizure",
+        "confused",
+        "confusion"
+      ],
+      "message": "Fainting, seizures or sudden confusion need urgent medical attention."
+    },
+    {
+      "id": "bleeding",
+      "keywords": [
+        "coughing blood",
+        "coughing up blood",
+        "vomiting blood",
+        "blood in vomit",
+        "blood in stool",
+        "heavy bleeding"
+      ],
+      "message": "Bleeding like this needs urgent medical attention."
+    },
+    {
+      "id": "stiff_neck",
+      "keywords": [
+        "stiff neck"
+      ],
+      "message": "A stiff neck together with fever or headache can be a sign of meningitis. Seek medical care right away."
+    }
+  ],
+  "conditions": [
+    {
+      "id": "fever",
+      "name": "Fever",
+      "keywords": [
+        "fever",
+        "temperature",
+        "chills",
+        "feverish"
+      ],
+      "article": {
+        "title": "Fever: first aid (Mayo Clinic)",
+        "url": "https://www.mayoclinic.org/diseases-conditions/fever/in-depth/fever/art-20050997"
+      }
+    },
+    {
+      "id": "cough",
+      "name": "Cough",
+      "keywords": [
+        "cough",
+        "coughing",
+        "phlegm",
+        "mucus",
+        "congestion",
+        "congested",
+        "runny nose",
+        "sneezing"
+      ],
+      "article": {
+        "title": "Cough: causes and treatment (Medical News Today)",
+        "url": "https://www.medicalnewstoday.com/articles/322394"
+      }
+    },
+    {
+      "id": "headache",
+      "name": "Headache",
+      "keywords": [
+        "headache",
+        "head hurts",
+        "head pain",
+        "migraine",
+        "head ache",
+        "head is pounding"
+      ],
+      "article": {
+        "title": "Chronic daily headaches (Mayo Clinic)",
+        "url": "https://www.mayoclinic.org/diseases-conditions/chronic-daily-headaches/in-depth/headaches/art-20047375"
+      }
+    },
+    {
+      "id": "sore_throat",
+      "name": "Sore throat",
+      "keywords": [
+        "sore throat",
+        "throat hurts",
+        "throat pain",
+        "scratchy throat",
+        "hard to swallow",
+        "painful swallowing",
+        "muffled voice",
+        "hoarse"
+      ],
+      "article": {
+        "title": "Sore throat: diagnosis and treatment (Mayo Clinic)",
+        "url": "https://www.mayoclinic.org/diseases-conditions/sore-throat/diagnosis-treatment/drc-20351640"
+      }
+    },
+    {
+      "id": "body_aches",
+      "name": "Muscle and body aches",
+      "keywords": [
+        "body aches",
+        "body ache",
+        "muscle pain",
+        "muscles hurt",
+        "sore muscles",
+        "muscle soreness",
+        "aches",
+        "achy",
+        "joint pain",
+        "back pain"
+      ],
+      "article": {
+        "title": "Ways to relieve pain naturally (Arthritis-Health)",
+        "url": "https://www.arthritis-health.com/blog/11-ways-relieve-pain-naturally"
+      }
+    },
+    {
+      "id": "stomach",
+      "name": "Vomiting or diarrhea",
+      "keywords": [
+        "diarrhea",
+        "vomiting",
+        "vomit",
+        "throwing up",
+        "threw up",
+        "nausea",
+        "nauseous",
+        "food poisoning",
+        "stomach ache",
+        "stomach pain",
+        "upset stomach",
+        "lightheaded",
+        "light headed",
+        "dizzy"
+      ],
+      "article": {
+        "title": "Diarrhea and vomiting (Healthline)",
+        "url": "https://www.healthline.com/health/diarrhea-and-vomiting"
+      }
+    },
+    {
+      "id": "breath",
+      "name": "Shortness of breath",
+      "keywords": [
+        "shortness of breath",
+        "short of breath",
+        "out of breath",
+        "breathless",
+        "wheezing",
+        "asthma",
+        "dyspnea"
+      ],
+      "article": {
+        "title": "Home treatments for shortness of breath (Healthline)",
+        "url": "https://www.healthline.com/health/home-treatments-for-shortness-of-breath"
+      }
+    },
+    {
+      "id": "fatigue",
+      "name": "Fatigue",
+      "keywords": [
+        "fatigue",
+        "fatigued",
+        "tired",
+        "exhausted",
+        "no energy",
+        "weak",
+        "weakness",
+        "sleepy"
+      ],
+      "article": {
+        "title": "Fatigue (MedlinePlus)",
+        "url": "https://medlineplus.gov/fatigue.html"
+      }
+    }
+  ]
+}
